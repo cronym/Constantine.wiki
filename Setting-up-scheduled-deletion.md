@@ -6,7 +6,7 @@ First, you'll need your own GitHub account if you don't have one already. Hit th
 
 Fork the repository by clicking this button
 
-![Screenshot of the top of the repo page with annotations pointing to the "Fork" button](https://imgur.com/gYCW8uk)
+<img width="1201" alt="Screenshot 2023-07-05 at 3 49 30 PM" src="https://github.com/cronym/Constantine/assets/858628/2153a04f-6a97-49dc-adf6-7059a58beac0">
 
 Forking creates a copy of this repo in your GitHub account, allowing you to set the variables needed to run the deleter.
 
@@ -26,7 +26,7 @@ You'll get a pop-up box with a new app password. **Keep this box open. You won't
 
 Back on your fork of the repo, click **Settings**
 
-![Screenshot of the top of the repo page with annotations pointing to the "Settings" button](https://imgur.com/m0AxMGD)
+<img width="857" alt="Screenshot 2023-07-05 at 4 16 54 PM" src="https://github.com/cronym/Constantine/assets/858628/532a49cb-26fd-472b-99ed-9d87a0513c76">
 
 On the left side, under **Security**, expand the **Secrets and variables** section.
 Click **Actions**
