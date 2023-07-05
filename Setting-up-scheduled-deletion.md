@@ -1,0 +1,58 @@
+## How do I set up the scheduled deleter?
+
+### GitHub first steps
+
+First, you'll need your own GitHub account if you don't have one already. Hit that "Sign up" button in the top right and then come back.
+
+Fork the repository by clicking this button
+
+![Screenshot of the top of the repo page with annotations pointing to the "Fork" button](https://imgur.com/gYCW8uk)
+
+Forking creates a copy of this repo in your GitHub account, allowing you to set the variables needed to run the deleter.
+
+### Creating a Bluesky app password
+
+Bluesky provides a way to create passwords for individual apps. Doing this is not strictly necessary - you can use your main Bluesky password, but I *highly* recommend creating and using an app password instead.
+
+On Bluesky click **Settings**
+Under Advanced click **App passwords**
+Click **Add App Password**
+Choose a name for the app password ("Constantine", "Hellthread Deleter", etc)
+Click **Create app password**
+
+You'll get a pop-up box with a new app password. **Keep this box open. You won't be able to retrieve the password after you close it.** Copy the password to your notes or leave the box open for now. You'll need it in a moment.
+
+### Configuring the delete action
+
+Back on your fork of the repo, click **Settings**
+
+![Screenshot of the top of the repo page with annotations pointing to the "Settings" button](https://imgur.com/m0AxMGD)
+
+On the left side, under **Security**, expand the **Secrets and variables** section.
+Click **Actions**
+
+On this page (which should default to the **Secrets** tab), click **New repository secret**
+
+Set the **Name** field to `BLUESKY_APP_PASSWORD`
+Paste the app password you generated on Bluesky into the **Value** field
+Click **Add secret**
+
+Switch to the **Variables** tab
+Click **New repository variable**
+Set the **Name** field to `BLUESKY_HANDLE`
+Set the **Value** field to your username/handle on Bluesky (e.g. `yourname.bsky.social`)
+Click **Add variable**
+
+You can optionally set a 3rd variable to control the maximum number of posts that can be deleted in a single run of the action (the default is 100). Create a variable named `MAX_DELETE_POSTS` and set it to your desired number.
+
+With these variables set, **the scheduled deleter will start running at midnight every night**.
+
+### Running the deleter
+If you want to test the deleter or start removing posts sooner, you can manually start it:
+
+Click **Actions** from your fork
+On the left side, select **Scheduled delete**
+Click **Run workflow**
+Leave the `main` branch selected
+Click **Run workflow**
+
