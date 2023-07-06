@@ -45,9 +45,14 @@ Click **Add variable**
 
 You can optionally set a 3rd variable to control the maximum number of posts that can be deleted in a single run of the action (the default is 100). Create a variable named `MAX_DELETE_POSTS` and set it to your desired number.
 
-With these variables set, **the scheduled deleter will start running at midnight every night**.
 
 ### Running the deleter
+Finally, click **Actions** on your fork - you'll be presented with this notice
+
+<img width="774" alt="Screenshot 2023-07-05 at 4 55 41 PM" src="https://github.com/cronym/Constantine/assets/858628/0470184c-138b-4f66-9028-9c4670ea75b1">
+
+Clicking the green button will enable the scheduled deleter workflow, which will begin running every night at midnight.
+
 If you want to test the deleter or start removing posts sooner, you can manually start it:
 
 Click **Actions** from your fork
@@ -55,4 +60,12 @@ On the left side, select **Scheduled delete**
 Click **Run workflow**
 Leave the `main` branch selected
 Click **Run workflow**
+
+### Disabling the deleter
+From the **Actions** page select the **Scheduled delete** workflow. 
+Click the ellipsis on the top right 
+<img width="1071" alt="Screenshot 2023-07-05 at 4 59 33 PM" src="https://github.com/cronym/Constantine/assets/858628/0bf77c84-1a90-4fa7-af0b-9125a7529b58">
+
+Click **Disable workflow**
+
 
